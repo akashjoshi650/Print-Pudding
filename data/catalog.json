@@ -1,0 +1,1034 @@
+{
+"products": [
+{
+"slug": "alphabet-tracing-worksheets",
+"cat": "kids",
+"title": "Alphabet Tracing Worksheets A to Z",
+"short": "Trace uppercase and lowercase letters with handwriting guide lines.",
+"long": "Each page shows one big model letter, three rows of dotted letters to trace and two blank rows to write alone. The guide lines (top line, dashed middle, red baseline) teach correct letter height from the start. Great for preschool and kindergarten, ages 3 to 6.",
+"files": [
+{
+"label": "Letter A sample (1 page)",
+"path": "kids/alphabet-tracing-letter-a.pdf"
+},
+{
+"label": "Full A\u2013Z pack (26 pages)",
+"path": "kids/alphabet-tracing-a-to-z.pdf"
+}
+],
+"tags": [
+"preschool",
+"writing"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "number-tracing-1-to-10",
+"cat": "kids",
+"title": "Number Tracing 1 to 10",
+"short": "Trace numbers 1\u201310 and count the matching dots.",
+"long": "Kids trace each number three times, then color in the same number of dots, linking the written number to real quantity. Ages 3 to 5.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/number-tracing-1-to-10.pdf"
+}
+],
+"tags": [
+"preschool",
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "pre-writing-lines",
+"cat": "kids",
+"title": "Pre-Writing Lines Practice",
+"short": "Straight, zigzag, wave, loop, bump and step lines to trace.",
+"long": "Before letters come lines. Six dotted patterns build the pencil control children need for writing. Start at the dot and follow the path to the circle. Ages 2 to 4.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/pre-writing-lines.pdf"
+}
+],
+"tags": [
+"toddler",
+"fine motor"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "count-and-circle",
+"cat": "kids",
+"title": "Count and Circle",
+"short": "Count colorful shapes and circle the right number.",
+"long": "Eight boxes of stars, circles and squares. Children count the shapes and circle the correct answer out of three choices. Ages 3 to 5.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/count-and-circle.pdf"
+}
+],
+"tags": [
+"math",
+"counting"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "morning-routine-chart",
+"cat": "kids",
+"title": "Morning Routine Chart for Kids",
+"short": "A weekly checklist that makes mornings calmer.",
+"long": "Eight simple steps from making the bed to shoes on, with a check box for every day of the week. Stick it on the fridge and let your child tick each step. Routine charts are one of the fastest-growing parenting searches of the year.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/morning-routine-chart.pdf"
+}
+],
+"tags": [
+"routines",
+"trending"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "bedtime-routine-chart",
+"cat": "kids",
+"title": "Bedtime Routine Chart for Kids",
+"short": "Eight cozy steps to a smoother bedtime.",
+"long": "Tidy up, bath, pajamas, teeth, story and lights out, with a box to tick each night of the week. Predictable routines help little ones wind down.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/bedtime-routine-chart.pdf"
+}
+],
+"tags": [
+"routines",
+"trending"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "chore-chart-for-kids",
+"cat": "kids",
+"title": "Chore Chart for Kids",
+"short": "Age-friendly chores with a box for every day.",
+"long": "Feed the pet, set the table, water the plants and more. A simple weekly chart that builds responsibility. Works for ages 4 to 10.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/chore-chart-for-kids.pdf"
+}
+],
+"tags": [
+"routines"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "odd-one-out-and-patterns",
+"cat": "kids",
+"title": "Odd One Out and Pattern Worksheets",
+"short": "Two logic pages: spot the different one, then finish the pattern.",
+"long": "Page one asks children to circle the shape or color that does not belong. Page two builds pattern skills (AB, AAB, ABC) by drawing what comes next. Ages 4 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/odd-one-out-and-patterns.pdf"
+}
+],
+"tags": [
+"logic",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "memory-matching-game",
+"cat": "kids",
+"title": "Printable Memory Matching Game",
+"short": "24 cut-out cards to play the classic pairs game.",
+"long": "Print, cut along the dashed lines, shuffle and lay face down. Twelve colorful shape pairs make it easy for young players and fun for the whole family. Print on card stock for best results.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/memory-matching-game.pdf"
+}
+],
+"tags": [
+"games",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "math-maze-even-numbers",
+"cat": "kids",
+"title": "Math Maze: Even Numbers",
+"short": "Color only even numbers to find the path.",
+"long": "Start at the star and color your way to the finish by stepping only on even numbers. A puzzle and a math lesson in one. Ages 6 to 8.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/math-maze-even-numbers.pdf"
+}
+],
+"tags": [
+"math",
+"puzzles"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "color-sorting-cut-and-paste",
+"cat": "kids",
+"title": "Color Sorting Cut and Paste",
+"short": "Montessori-style sorting: cut the shapes, glue them in the right jar.",
+"long": "Four color jars and sixteen shapes to cut out and sort. Practises scissor skills, color recognition and sorting in one activity. Ages 3 to 5.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/color-sorting-cut-and-paste.pdf"
+}
+],
+"tags": [
+"montessori",
+"cut and paste"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "road-trip-bingo",
+"cat": "kids",
+"title": "Road Trip Bingo",
+"short": "Four different bingo cards for car journeys.",
+"long": "Spot cows, bridges, red cars and more out the window. Five in a row wins. Four unique cards so the whole back seat can play, with no screens needed.",
+"files": [
+{
+"label": "Download PDF (4 cards)",
+"path": "kids/road-trip-bingo.pdf"
+}
+],
+"tags": [
+"travel",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "screen-free-activity-cards",
+"cat": "kids",
+"title": "Screen-Free Activity Cards for Kids",
+"short": "18 ideas to beat boredom without a screen.",
+"long": "Build a blanket fort, have a dance party, plant a seed. Cut out the cards and keep them in a jar for the next time someone says \"I am bored\".",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/screen-free-activity-cards.pdf"
+}
+],
+"tags": [
+"screen-free",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "winter-new-year-activity-pack",
+"cat": "kids",
+"title": "Winter and New Year 2027 Activity Pack",
+"short": "Two word searches, snowflake counting and a 2027 goals page.",
+"long": "A four-page seasonal pack for the holidays: a winter word search, a New Year word search, a count-the-snowflakes page and a \"My 2027 goals\" sheet to draw or write on.",
+"files": [
+{
+"label": "Download PDF (4 pages)",
+"path": "kids/winter-new-year-2027-activity-pack.pdf"
+}
+],
+"tags": [
+"seasonal",
+"new year"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "2027-calendar-for-kids",
+"cat": "kids",
+"title": "2027 Calendar for Kids",
+"short": "Big, bold months with space for goals and special days.",
+"long": "Twelve landscape pages with large dates kids can read, plus lines for \"This month I want to learn\" and \"Special days\".",
+"files": [
+{
+"label": "Download PDF (12 pages)",
+"path": "kids/2027-calendar-for-kids.pdf"
+}
+],
+"tags": [
+"calendar",
+"2027"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "daily-planner",
+"cat": "planners",
+"title": "Daily Planner Page",
+"short": "Hourly schedule, top 3 priorities, to-do list, meals, water and mood.",
+"long": "A calm one-page layout to plan your whole day: a 6 am\u20138 pm schedule, three priorities, a to-do list, meals, notes, a water tracker and a mood check. Undated, so you can print it any day.",
+"files": [
+{
+"label": "Sage",
+"path": "planners/daily-planner-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "planners/daily-planner-blush.pdf"
+},
+{
+"label": "Slate",
+"path": "planners/daily-planner-slate.pdf"
+}
+],
+"tags": [
+"planner"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "weekly-planner",
+"cat": "planners",
+"title": "Weekly Planner",
+"short": "Seven day boxes plus goals and notes, on one landscape page.",
+"long": "See your whole week at a glance. Each day has a checklist, and the last box is for weekly goals and notes. Undated and reusable.",
+"files": [
+{
+"label": "Sage",
+"path": "planners/weekly-planner-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "planners/weekly-planner-blush.pdf"
+},
+{
+"label": "Slate",
+"path": "planners/weekly-planner-slate.pdf"
+}
+],
+"tags": [
+"planner"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "habit-tracker",
+"cat": "planners",
+"title": "Monthly Habit Tracker",
+"short": "Track up to 15 habits across 31 days.",
+"long": "Write your habits on the left and fill a circle every day you stick to them. Watching the streak grow is the motivation.",
+"files": [
+{
+"label": "Sage",
+"path": "planners/habit-tracker-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "planners/habit-tracker-blush.pdf"
+},
+{
+"label": "Slate",
+"path": "planners/habit-tracker-slate.pdf"
+}
+],
+"tags": [
+"habits"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "to-do-list",
+"cat": "planners",
+"title": "Prioritised To-Do List",
+"short": "Must do, should do, could do and follow up.",
+"long": "A to-do list that sorts tasks by importance, so the things that matter get done first.",
+"files": [
+{
+"label": "Sage",
+"path": "planners/to-do-list-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "planners/to-do-list-blush.pdf"
+},
+{
+"label": "Slate",
+"path": "planners/to-do-list-slate.pdf"
+}
+],
+"tags": [
+"productivity"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "monthly-budget-planner",
+"cat": "finance",
+"title": "Monthly Budget Planner",
+"short": "Income, a summary box and 15 expense lines with budget vs actual.",
+"long": "Plan the month before it starts. List your income, set a budget for each expense, fill in what you actually spent and see the difference. Includes common lines like rent or EMI, groceries, SIP savings and subscriptions.",
+"files": [
+{
+"label": "Download PDF",
+"path": "finance/monthly-budget-planner.pdf"
+}
+],
+"tags": [
+"budget"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "expense-tracker",
+"cat": "finance",
+"title": "Expense Tracker",
+"short": "Log every spend with date, category and payment method.",
+"long": "Writing each expense down is the simplest way to see where the money goes. One page covers a busy month.",
+"files": [
+{
+"label": "Download PDF",
+"path": "finance/expense-tracker.pdf"
+}
+],
+"tags": [
+"budget"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "bill-payment-tracker",
+"cat": "finance",
+"title": "Bill Payment Tracker",
+"short": "Tick off every bill, every month, for a whole year.",
+"long": "List your bills and due dates once, then tick each month as you pay. Never miss a payment or late fee again.",
+"files": [
+{
+"label": "Download PDF",
+"path": "finance/bill-payment-tracker.pdf"
+}
+],
+"tags": [
+"bills"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "savings-challenge-tracker",
+"cat": "finance",
+"title": "100-Step Savings Challenge",
+"short": "Color a circle every time you save.",
+"long": "Set a goal, divide it into 100 steps and color a numbered circle each time you put money aside. A visual way to stay motivated.",
+"files": [
+{
+"label": "Download PDF",
+"path": "finance/savings-challenge-tracker.pdf"
+}
+],
+"tags": [
+"savings"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "debt-payoff-tracker",
+"cat": "finance",
+"title": "Debt Payoff Tracker",
+"short": "Record each payment and watch the balance shrink.",
+"long": "Note the lender, interest rate and target date, then log every payment and the balance left. One sheet per loan or card.",
+"files": [
+{
+"label": "Download PDF",
+"path": "finance/debt-payoff-tracker.pdf"
+}
+],
+"tags": [
+"debt"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "weekly-study-planner",
+"cat": "study",
+"title": "Weekly Study Planner",
+"short": "A time-slot grid for the week plus goals and deadlines.",
+"long": "Block out study time before and after school or college, set weekly goals and keep tests and deadlines in view.",
+"files": [
+{
+"label": "Download PDF",
+"path": "study/weekly-study-planner.pdf"
+}
+],
+"tags": [
+"students"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "exam-revision-timetable",
+"cat": "study",
+"title": "Exam Revision Timetable",
+"short": "Plan topics day by day until the exam.",
+"long": "Write the exam date at the top, then fill in subject, topics and time for each day, ticking each session as you finish.",
+"files": [
+{
+"label": "Download PDF",
+"path": "study/exam-revision-timetable.pdf"
+}
+],
+"tags": [
+"exams"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "assignment-tracker",
+"cat": "study",
+"title": "Assignment Tracker",
+"short": "Subject, task, due date, status and grade in one list.",
+"long": "Keep every assignment in one place so nothing slips. Works for school, college and online courses.",
+"files": [
+{
+"label": "Download PDF",
+"path": "study/assignment-tracker.pdf"
+}
+],
+"tags": [
+"students"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "focus-session-tracker",
+"cat": "study",
+"title": "Focus Session Tracker",
+"short": "Track 25-minute study sessions for up to 10 tasks.",
+"long": "Study 25 minutes, rest 5 (the Pomodoro method). Fill a circle for each session to see how much focused work you really did.",
+"files": [
+{
+"label": "Download PDF",
+"path": "study/pomodoro-study-tracker.pdf"
+}
+],
+"tags": [
+"focus"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "2027-wall-calendar",
+"cat": "calendars",
+"title": "2027 Wall Calendar",
+"short": "A designer monthly calendar with a cover and notes column.",
+"long": "Thirteen landscape pages: a cover plus one page per month with a notes column and large date boxes. Choose from three soft color themes.",
+"files": [
+{
+"label": "Sage",
+"path": "calendars/2027-calendar-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "calendars/2027-calendar-blush.pdf"
+},
+{
+"label": "Sand",
+"path": "calendars/2027-calendar-sand.pdf"
+}
+],
+"tags": [
+"2027"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "2027-year-at-a-glance",
+"cat": "calendars",
+"title": "2027 Year at a Glance",
+"short": "All twelve months of 2027 on a single page.",
+"long": "A clean one-page yearly calendar for your desk, fridge or planner binder. Four colors.",
+"files": [
+{
+"label": "Sage",
+"path": "calendars/2027-year-at-a-glance-sage.pdf"
+},
+{
+"label": "Blush",
+"path": "calendars/2027-year-at-a-glance-blush.pdf"
+},
+{
+"label": "Sand",
+"path": "calendars/2027-year-at-a-glance-sand.pdf"
+},
+{
+"label": "Slate",
+"path": "calendars/2027-year-at-a-glance-slate.pdf"
+}
+],
+"tags": [
+"2027"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "2027-monthly-calendar",
+"cat": "calendars",
+"title": "2027 Simple Monthly Calendar",
+"short": "Bright, simple monthly grids with big writing space.",
+"long": "Twelve colorful landscape pages with roomy date boxes for appointments, school events and birthdays.",
+"files": [
+{
+"label": "Download PDF (12 pages)",
+"path": "kids/2027-monthly-calendar.pdf"
+}
+],
+"tags": [
+"2027"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "kindness-challenge-cards",
+"cat": "activity-cards",
+"title": "Kindness Challenge Cards",
+"short": "24 small acts of kindness to do each day.",
+"long": "Write a thank-you note, call a grandparent, leave a kind sticky note. Pick a card a day, at home or in the classroom.",
+"files": [
+{
+"label": "Download PDF (24 cards)",
+"path": "activity-cards/kindness-challenge-cards.pdf"
+}
+],
+"tags": [
+"kindness",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "family-conversation-cards",
+"cat": "activity-cards",
+"title": "Family Conversation Starter Cards",
+"short": "24 fun questions for dinner, car rides and bedtime.",
+"long": "\"What would you name a pet dragon?\" Simple questions that get everyone talking and put the phones down.",
+"files": [
+{
+"label": "Download PDF (24 cards)",
+"path": "activity-cards/family-conversation-cards.pdf"
+}
+],
+"tags": [
+"family",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "winter-activity-cards",
+"cat": "activity-cards",
+"title": "Winter Activity Cards",
+"short": "24 cozy screen-free things to do this winter.",
+"long": "Paper snowflakes, hot cocoa tasting, a cardboard castle. Cut out, mix up and pick one whenever the day needs a plan.",
+"files": [
+{
+"label": "Download PDF (24 cards)",
+"path": "activity-cards/winter-screen-free-activity-cards.pdf"
+}
+],
+"tags": [
+"winter",
+"seasonal"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "christmas-tree-card",
+"cat": "cards",
+"title": "Christmas Tree Card",
+"short": "A glowing tree with colorful baubles, gifts and falling snow.",
+"design": "tree",
+"long": "A glowing tree with colorful baubles, gifts and falling snow. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/christmas-tree-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "holly-wreath-christmas-card",
+"cat": "cards",
+"title": "Holly Wreath Christmas Card",
+"short": "A lush green wreath with red berries and a big bow.",
+"design": "wreath",
+"long": "A lush green wreath with red berries and a big bow. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/holly-wreath-christmas-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "snowman-christmas-card",
+"cat": "cards",
+"title": "Snowman Christmas Card",
+"short": "A cheerful snowman under a starry, snowy night sky.",
+"design": "snowman",
+"long": "A cheerful snowman under a starry, snowy night sky. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/snowman-christmas-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "red-ornaments-christmas-card",
+"cat": "cards",
+"title": "Red Ornaments Christmas Card",
+"short": "Three bright baubles hanging on a festive red background.",
+"design": "ornaments",
+"long": "Three bright baubles hanging on a festive red background. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/red-ornaments-christmas-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "candy-cane-christmas-card",
+"cat": "cards",
+"title": "Candy Cane Christmas Card",
+"short": "Striped candy canes, holly corners and a candy-stripe border.",
+"design": "candycane",
+"long": "Striped candy canes, holly corners and a candy-stripe border. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/candy-cane-christmas-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "snowy-village-christmas-card",
+"cat": "cards",
+"title": "Snowy Village Christmas Card",
+"short": "Little lit-up houses in the snow under a shining star.",
+"design": "village",
+"long": "Little lit-up houses in the snow under a shining star. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/snowy-village-christmas-card.pdf"
+}
+],
+"tags": [
+"christmas",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "birthday-balloons-card",
+"cat": "cards",
+"title": "Birthday Balloons Card",
+"short": "A bunch of bright balloons and confetti for any age.",
+"design": "balloons",
+"long": "A bunch of bright balloons and confetti for any age. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/birthday-balloons-card.pdf"
+}
+],
+"tags": [
+"birthday",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "birthday-cake-card",
+"cat": "cards",
+"title": "Birthday Cake Card",
+"short": "A two-tier pink cake with candles on a bold blue confetti background.",
+"design": "cake",
+"long": "A two-tier pink cake with candles on a bold blue confetti background. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/birthday-cake-card.pdf"
+}
+],
+"tags": [
+"birthday",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "thank-you-flowers-card",
+"cat": "cards",
+"title": "Thank You Flowers Card",
+"short": "A colorful bouquet that says thanks in the happiest way.",
+"design": "flowers",
+"long": "A colorful bouquet that says thanks in the happiest way. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/thank-you-flowers-card.pdf"
+}
+],
+"tags": [
+"thank-you",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "new-year-2027-fireworks-card",
+"cat": "cards",
+"title": "New Year 2027 Fireworks Card",
+"short": "Fireworks bursting across the night sky to welcome 2027.",
+"design": "fireworks",
+"long": "Fireworks bursting across the night sky to welcome 2027. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/new-year-2027-fireworks-card.pdf"
+}
+],
+"tags": [
+"new-year",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "diwali-diyas-card",
+"cat": "cards",
+"title": "Diwali Diyas Card",
+"short": "A bright rangoli flower and three glowing diyas.",
+"design": "diwali",
+"long": "A bright rangoli flower and three glowing diyas. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/diwali-diyas-card.pdf"
+}
+],
+"tags": [
+"diwali",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "congratulations-trophy-card",
+"cat": "cards",
+"title": "Congratulations Trophy Card",
+"short": "A golden trophy and confetti for graduations, new jobs and big wins.",
+"design": "congrats",
+"long": "A golden trophy and confetti for graduations, new jobs and big wins. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/congratulations-trophy-card.pdf"
+}
+],
+"tags": [
+"congratulations",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "valentine-hearts-card",
+"cat": "cards",
+"title": "Valentine Hearts Card",
+"short": "A big heart surrounded by floating hearts on bold pink.",
+"design": "hearts",
+"long": "A big heart surrounded by floating hearts on bold pink. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/valentine-hearts-card.pdf"
+}
+],
+"tags": [
+"valentine",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "gift-tags",
+"cat": "cards",
+"title": "Printable Gift Tags",
+"short": "12 tags: For you, With love, Merry Christmas, Happy Birthday and more.",
+"long": "Print on card stock, cut along the dashed lines and punch a hole at the circle. To and From lines on every tag.",
+"files": [
+{
+"label": "Download PDF",
+"path": "cards/gift-tags.pdf"
+}
+],
+"tags": [
+"gifts"
+],
+"w": 495,
+"h": 640
+}
+],
+"cats": [
+{
+"slug": "kids",
+"name": "Kids activities",
+"desc": "Tracing, counting, puzzles, routine charts and games for ages 2\u20138.",
+"color": "#ff6b4a"
+},
+{
+"slug": "planners",
+"name": "Planners",
+"desc": "Daily, weekly, habit and to-do pages in calm colors.",
+"color": "#2bb0a8"
+},
+{
+"slug": "finance",
+"name": "Budget & finance",
+"desc": "Budget sheets, expense and bill trackers, savings challenges.",
+"color": "#f2a516"
+},
+{
+"slug": "study",
+"name": "Study planners",
+"desc": "Study schedules, revision timetables and assignment trackers.",
+"color": "#5b6cff"
+},
+{
+"slug": "calendars",
+"name": "2027 calendars",
+"desc": "Designer wall calendars and year-at-a-glance pages.",
+"color": "#e8467c"
+},
+{
+"slug": "cards",
+"name": "Cards & gift tags",
+"desc": "Vibrant cards for Christmas, birthdays, Diwali, New Year and more. Personalise them online or print and write.",
+"color": "#9b5de5"
+},
+{
+"slug": "activity-cards",
+"name": "Activity cards",
+"desc": "Kindness, conversation and screen-free idea cards.",
+"color": "#1aa35b"
+}
+],
+"featured": [
+"christmas-tree-card",
+"morning-routine-chart",
+"2027-wall-calendar",
+"birthday-balloons-card",
+"winter-new-year-activity-pack",
+"monthly-budget-planner",
+"new-year-2027-fireworks-card",
+"daily-planner"
+]
+}
