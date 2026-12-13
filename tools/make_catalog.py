@@ -1,0 +1,39 @@
+import sys, json, os
+sys.path.insert(0,'/root/site-gen'); from products import P, CATS, FEATURED
+from PIL import Image
+OLD={'thank-you-card','happy-birthday-card','merry-christmas-card','happy-new-year-2027-card','congratulations-card','happy-diwali-card'}
+D=json.load(open('/root/pp/data/designs.json'))
+NAMES={'tree':('christmas-tree-card','Christmas Tree Card','A glowing tree with colorful baubles, gifts and falling snow.'),
+'wreath':('holly-wreath-christmas-card','Holly Wreath Christmas Card','A lush green wreath with red berries and a big bow.'),
+'snowman':('snowman-christmas-card','Snowman Christmas Card','A cheerful snowman under a starry, snowy night sky.'),
+'ornaments':('red-ornaments-christmas-card','Red Ornaments Christmas Card','Three bright baubles hanging on a festive red background.'),
+'candycane':('candy-cane-christmas-card','Candy Cane Christmas Card','Striped candy canes, holly corners and a candy-stripe border.'),
+'village':('snowy-village-christmas-card','Snowy Village Christmas Card','Little lit-up houses in the snow under a shining star.'),
+'balloons':('birthday-balloons-card','Birthday Balloons Card','A bunch of bright balloons and confetti for any age.'),
+'cake':('birthday-cake-card','Birthday Cake Card','A two-tier pink cake with candles on a bold blue confetti background.'),
+'flowers':('thank-you-flowers-card','Thank You Flowers Card','A colorful bouquet that says thanks in the happiest way.'),
+'fireworks':('new-year-2027-fireworks-card','New Year 2027 Fireworks Card','Fireworks bursting across the night sky to welcome 2027.'),
+'diwali':('diwali-diyas-card','Diwali Diyas Card','A bright rangoli flower and three glowing diyas.'),
+'congrats':('congratulations-trophy-card','Congratulations Trophy Card','A golden trophy and confetti for graduations, new jobs and big wins.'),
+'hearts':('valentine-hearts-card','Valentine Hearts Card','A big heart surrounded by floating hearts on bold pink.')}
+OCC={'christmas':'Christmas','birthday':'birthday','thank-you':'thank-you','new-year':'New Year','diwali':'Diwali','congratulations':'congratulations','valentine':"Valentine's Day"}
+prods=[]
+for p in P:
+    if p[0] in OLD: continue
+    prods.append(dict(slug=p[0],cat=p[1],title=p[2],short=p[3],long=p[4],files=[dict(label=l,path=r) for l,r in p[5]],tags=p[6]))
+cards=[]
+for k,(slug,title,short) in NAMES.items():
+    d=D[k]
+    cards.append(dict(slug=slug,cat='cards',title=title,short=short,design=k,
+      long=f"{short} Print it as a fold-in-half card (5.5 × 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+      files=[dict(label='Download printable PDF',path=f'cards/{slug}.pdf')],tags=[d['occ'],'greeting card','personalised']))
+# put cards first in the cards category, gift tags last
+gt=[p for p in prods if p['slug']=='gift-tags']; prods=[p for p in prods if p['slug']!='gift-tags']
+prods=prods+cards+gt
+for p in prods:
+    im=Image.open(f"/root/pp/public/img/{p['slug']}.webp"); p['w'],p['h']=im.size
+cats=[dict(slug=c[0],name=c[1],desc=c[2],color=c[3]) for c in CATS]
+cats[[c['slug'] for c in cats].index('cards')].update(name='Cards & gift tags',desc='Vibrant cards for Christmas, birthdays, Diwali, New Year and more. Personalise them online or print and write.')
+feat=['christmas-tree-card','morning-routine-chart','2027-wall-calendar','birthday-balloons-card','winter-new-year-activity-pack','monthly-budget-planner','new-year-2027-fireworks-card','daily-planner']
+json.dump(dict(products=prods,cats=cats,featured=feat),open('/root/pp/data/catalog.json','w'),indent=0)
+print(len(prods))

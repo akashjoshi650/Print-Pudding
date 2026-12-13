@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Great Vibes";src:url(greatvibes.woff2)}@font-face{font-family:Fredoka;src:url(fredoka.woff2);font-weight:300 700}
+@font-face{font-family:"DM Serif Display";src:url(dmserif.woff2)}@font-face{font-family:Nunito;src:url(nunito.woff2);font-weight:200 1000}
+@page{size:11in 8.5in;margin:0}html,body{margin:0}
+.pg{width:11in;height:8.5in;display:flex;page-break-after:always;position:relative}
+.half{width:5.5in;height:8.5in;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.front img{width:5in;height:7in;display:block}
+.back{font:600 11px Nunito;color:#999;gap:6px}.back img{width:28px}
+.fold{position:absolute;left:5.5in;top:0;height:.25in;border-left:1px dashed #ccc}.fold.b{top:auto;bottom:0}
+.inside{padding:0 .6in;box-sizing:border-box;align-items:stretch}.inside p{font:400 34px "Great Vibes";color:#666;margin:0 0 30px}
+.inside i{display:block;border-bottom:1px solid #ccc;height:44px}
+body.prev .pg{display:none}body.prev canvas{display:block}canvas{display:none;width:500px;height:700px}
+</style></head><body>
+<canvas id="c" width="1500" height="2100"></canvas>
+<div class="pg"><div class="half back"><img src="favicon.svg"><span>Free printable card</span></div><div class="half front"><img id="f"></div><i class="fold"></i><i class="fold b"></i></div>
+<div class="pg"><div class="half"></div><div class="half inside"><p>Dear</p><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<script type="module">
+import {drawCard,DEFAULTS} from './cardRender.js';
+const [key,mode]=location.hash.slice(1).split(',');
+if(mode==='prev')document.body.className='prev';
+const meta=await (await fetch('designs.json')).json(); const d=meta[key];
+await Promise.all(['400 40px "Great Vibes"','700 40px Fredoka','400 40px "DM Serif Display"','600 20px Nunito','700 20px Nunito'].map(f=>document.fonts.load(f)));
+const img=new Image(); img.src=key+'.svg'; await img.decode();
+const t={...DEFAULTS[d.occ], greeting:d.greet}; if(mode!=='prev'){} // printable keeps a default greeting, message left for handwriting
+const tp={greeting:t.greeting,font:t.font};
+const c=document.getElementById('c'); drawCard(c.getContext('2d'),img,d,mode==='prev'?tp:tp,1500,2100);
+document.getElementById('f').src=c.toDataURL('image/png'); document.title='done';
+</script></body></html>
