@@ -959,6 +959,258 @@
 "h": 700
 },
 {
+"slug": "birthday-superstar-card",
+"cat": "cards",
+"title": "Birthday Superstar Card",
+"short": "A big star and a burst of confetti stars for a birthday superstar.",
+"design": "stars",
+"long": "A big star and a burst of confetti stars for a birthday superstar. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/birthday-superstar-card.pdf"
+}
+],
+"tags": [
+"birthday",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "anniversary-rings-card",
+"cat": "cards",
+"title": "Anniversary Rings Card",
+"short": "Two golden rings and a little heart on an elegant night-blue background.",
+"design": "anniversary",
+"long": "Two golden rings and a little heart on an elegant night-blue background. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/anniversary-rings-card.pdf"
+}
+],
+"tags": [
+"anniversary",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "get-well-soon-sunshine-card",
+"cat": "cards",
+"title": "Get Well Soon Sunshine Card",
+"short": "A smiling sun and fluffy clouds to brighten a recovery.",
+"design": "getwell",
+"long": "A smiling sun and fluffy clouds to brighten a recovery. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/get-well-soon-sunshine-card.pdf"
+}
+],
+"tags": [
+"get-well",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "new-baby-welcome-card",
+"cat": "cards",
+"title": "New Baby Welcome Card",
+"short": "A sweet pram, moon and stars to welcome a little one.",
+"design": "newbaby",
+"long": "A sweet pram, moon and stars to welcome a little one. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/new-baby-welcome-card.pdf"
+}
+],
+"tags": [
+"new-baby",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "graduation-cap-card",
+"cat": "cards",
+"title": "Graduation Cap Card",
+"short": "A cap, diploma and confetti for the class of 2027.",
+"design": "graduation",
+"long": "A cap, diploma and confetti for the class of 2027. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/graduation-cap-card.pdf"
+}
+],
+"tags": [
+"graduation",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "eid-mubarak-card",
+"cat": "cards",
+"title": "Eid Mubarak Card",
+"short": "A crescent moon, glowing lanterns and a golden mosque.",
+"design": "eid",
+"long": "A crescent moon, glowing lanterns and a golden mosque. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/eid-mubarak-card.pdf"
+}
+],
+"tags": [
+"eid",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "happy-holi-colors-card",
+"cat": "cards",
+"title": "Happy Holi Colors Card",
+"short": "Bursts of pink, blue, yellow and green gulal for the festival of colors.",
+"design": "holi",
+"long": "Bursts of pink, blue, yellow and green gulal for the festival of colors. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/happy-holi-colors-card.pdf"
+}
+],
+"tags": [
+"holi",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "raksha-bandhan-rakhi-card",
+"cat": "cards",
+"title": "Raksha Bandhan Rakhi Card",
+"short": "A bright flower rakhi on a red thread for brothers and sisters.",
+"design": "rakhi",
+"long": "A bright flower rakhi on a red thread for brothers and sisters. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/raksha-bandhan-rakhi-card.pdf"
+}
+],
+"tags": [
+"rakhi",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "mothers-day-flowers-card",
+"cat": "cards",
+"title": "Mother's Day Flowers Card",
+"short": "Pink blooms and tiny hearts to say thank you, Mum.",
+"design": "mothers",
+"long": "Pink blooms and tiny hearts to say thank you, Mum. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/mothers-day-flowers-card.pdf"
+}
+],
+"tags": [
+"mothers-day",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "fathers-day-card",
+"cat": "cards",
+"title": "Father's Day Card",
+"short": "A smart shirt and tie on a cool teal background for Dad.",
+"design": "fathers",
+"long": "A smart shirt and tie on a cool teal background for Dad. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/fathers-day-card.pdf"
+}
+],
+"tags": [
+"fathers-day",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "easter-eggs-card",
+"cat": "cards",
+"title": "Easter Eggs Card",
+"short": "Pastel painted eggs in the spring grass.",
+"design": "easter",
+"long": "Pastel painted eggs in the spring grass. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/easter-eggs-card.pdf"
+}
+],
+"tags": [
+"easter",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
+"slug": "halloween-pumpkin-card",
+"cat": "cards",
+"title": "Halloween Pumpkin Card",
+"short": "A grinning jack-o'-lantern under a full moon.",
+"design": "halloween",
+"long": "A grinning jack-o'-lantern under a full moon. Print it as a fold-in-half card (5.5 \u00d7 8.5 inches when folded) with lined space inside to write your message, or personalise it online first: add your own greeting, message and name, then download or print.",
+"files": [
+{
+"label": "Download printable PDF",
+"path": "cards/halloween-pumpkin-card.pdf"
+}
+],
+"tags": [
+"halloween",
+"greeting card",
+"personalised"
+],
+"w": 500,
+"h": 700
+},
+{
 "slug": "gift-tags",
 "cat": "cards",
 "title": "Printable Gift Tags",
@@ -972,6 +1224,1575 @@
 ],
 "tags": [
 "gifts"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-a-tracing-worksheet",
+"cat": "kids",
+"title": "Letter A Tracing Worksheet",
+"short": "Trace big and small Aa, the word \"Apple\", and find the letter.",
+"long": "A one-page worksheet for the letter A: a big model Aa, rows of dotted uppercase and lowercase A to trace, the word Apple to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-a-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-b-tracing-worksheet",
+"cat": "kids",
+"title": "Letter B Tracing Worksheet",
+"short": "Trace big and small Bb, the word \"Ball\", and find the letter.",
+"long": "A one-page worksheet for the letter B: a big model Bb, rows of dotted uppercase and lowercase B to trace, the word Ball to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-b-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-c-tracing-worksheet",
+"cat": "kids",
+"title": "Letter C Tracing Worksheet",
+"short": "Trace big and small Cc, the word \"Cat\", and find the letter.",
+"long": "A one-page worksheet for the letter C: a big model Cc, rows of dotted uppercase and lowercase C to trace, the word Cat to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-c-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-d-tracing-worksheet",
+"cat": "kids",
+"title": "Letter D Tracing Worksheet",
+"short": "Trace big and small Dd, the word \"Dog\", and find the letter.",
+"long": "A one-page worksheet for the letter D: a big model Dd, rows of dotted uppercase and lowercase D to trace, the word Dog to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-d-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-e-tracing-worksheet",
+"cat": "kids",
+"title": "Letter E Tracing Worksheet",
+"short": "Trace big and small Ee, the word \"Egg\", and find the letter.",
+"long": "A one-page worksheet for the letter E: a big model Ee, rows of dotted uppercase and lowercase E to trace, the word Egg to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-e-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-f-tracing-worksheet",
+"cat": "kids",
+"title": "Letter F Tracing Worksheet",
+"short": "Trace big and small Ff, the word \"Fish\", and find the letter.",
+"long": "A one-page worksheet for the letter F: a big model Ff, rows of dotted uppercase and lowercase F to trace, the word Fish to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-f-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-g-tracing-worksheet",
+"cat": "kids",
+"title": "Letter G Tracing Worksheet",
+"short": "Trace big and small Gg, the word \"Goat\", and find the letter.",
+"long": "A one-page worksheet for the letter G: a big model Gg, rows of dotted uppercase and lowercase G to trace, the word Goat to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-g-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-h-tracing-worksheet",
+"cat": "kids",
+"title": "Letter H Tracing Worksheet",
+"short": "Trace big and small Hh, the word \"Hat\", and find the letter.",
+"long": "A one-page worksheet for the letter H: a big model Hh, rows of dotted uppercase and lowercase H to trace, the word Hat to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-h-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-i-tracing-worksheet",
+"cat": "kids",
+"title": "Letter I Tracing Worksheet",
+"short": "Trace big and small Ii, the word \"Igloo\", and find the letter.",
+"long": "A one-page worksheet for the letter I: a big model Ii, rows of dotted uppercase and lowercase I to trace, the word Igloo to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-i-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-j-tracing-worksheet",
+"cat": "kids",
+"title": "Letter J Tracing Worksheet",
+"short": "Trace big and small Jj, the word \"Jam\", and find the letter.",
+"long": "A one-page worksheet for the letter J: a big model Jj, rows of dotted uppercase and lowercase J to trace, the word Jam to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-j-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-k-tracing-worksheet",
+"cat": "kids",
+"title": "Letter K Tracing Worksheet",
+"short": "Trace big and small Kk, the word \"Kite\", and find the letter.",
+"long": "A one-page worksheet for the letter K: a big model Kk, rows of dotted uppercase and lowercase K to trace, the word Kite to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-k-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-l-tracing-worksheet",
+"cat": "kids",
+"title": "Letter L Tracing Worksheet",
+"short": "Trace big and small Ll, the word \"Lion\", and find the letter.",
+"long": "A one-page worksheet for the letter L: a big model Ll, rows of dotted uppercase and lowercase L to trace, the word Lion to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-l-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-m-tracing-worksheet",
+"cat": "kids",
+"title": "Letter M Tracing Worksheet",
+"short": "Trace big and small Mm, the word \"Moon\", and find the letter.",
+"long": "A one-page worksheet for the letter M: a big model Mm, rows of dotted uppercase and lowercase M to trace, the word Moon to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-m-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-n-tracing-worksheet",
+"cat": "kids",
+"title": "Letter N Tracing Worksheet",
+"short": "Trace big and small Nn, the word \"Nest\", and find the letter.",
+"long": "A one-page worksheet for the letter N: a big model Nn, rows of dotted uppercase and lowercase N to trace, the word Nest to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-n-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-o-tracing-worksheet",
+"cat": "kids",
+"title": "Letter O Tracing Worksheet",
+"short": "Trace big and small Oo, the word \"Owl\", and find the letter.",
+"long": "A one-page worksheet for the letter O: a big model Oo, rows of dotted uppercase and lowercase O to trace, the word Owl to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-o-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-p-tracing-worksheet",
+"cat": "kids",
+"title": "Letter P Tracing Worksheet",
+"short": "Trace big and small Pp, the word \"Pig\", and find the letter.",
+"long": "A one-page worksheet for the letter P: a big model Pp, rows of dotted uppercase and lowercase P to trace, the word Pig to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-p-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-q-tracing-worksheet",
+"cat": "kids",
+"title": "Letter Q Tracing Worksheet",
+"short": "Trace big and small Qq, the word \"Queen\", and find the letter.",
+"long": "A one-page worksheet for the letter Q: a big model Qq, rows of dotted uppercase and lowercase Q to trace, the word Queen to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-q-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-r-tracing-worksheet",
+"cat": "kids",
+"title": "Letter R Tracing Worksheet",
+"short": "Trace big and small Rr, the word \"Rain\", and find the letter.",
+"long": "A one-page worksheet for the letter R: a big model Rr, rows of dotted uppercase and lowercase R to trace, the word Rain to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-r-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-s-tracing-worksheet",
+"cat": "kids",
+"title": "Letter S Tracing Worksheet",
+"short": "Trace big and small Ss, the word \"Sun\", and find the letter.",
+"long": "A one-page worksheet for the letter S: a big model Ss, rows of dotted uppercase and lowercase S to trace, the word Sun to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-s-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-t-tracing-worksheet",
+"cat": "kids",
+"title": "Letter T Tracing Worksheet",
+"short": "Trace big and small Tt, the word \"Tree\", and find the letter.",
+"long": "A one-page worksheet for the letter T: a big model Tt, rows of dotted uppercase and lowercase T to trace, the word Tree to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-t-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-u-tracing-worksheet",
+"cat": "kids",
+"title": "Letter U Tracing Worksheet",
+"short": "Trace big and small Uu, the word \"Umbrella\", and find the letter.",
+"long": "A one-page worksheet for the letter U: a big model Uu, rows of dotted uppercase and lowercase U to trace, the word Umbrella to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-u-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-v-tracing-worksheet",
+"cat": "kids",
+"title": "Letter V Tracing Worksheet",
+"short": "Trace big and small Vv, the word \"Van\", and find the letter.",
+"long": "A one-page worksheet for the letter V: a big model Vv, rows of dotted uppercase and lowercase V to trace, the word Van to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-v-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-w-tracing-worksheet",
+"cat": "kids",
+"title": "Letter W Tracing Worksheet",
+"short": "Trace big and small Ww, the word \"Whale\", and find the letter.",
+"long": "A one-page worksheet for the letter W: a big model Ww, rows of dotted uppercase and lowercase W to trace, the word Whale to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-w-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-x-tracing-worksheet",
+"cat": "kids",
+"title": "Letter X Tracing Worksheet",
+"short": "Trace big and small Xx, the word \"Xylophone\", and find the letter.",
+"long": "A one-page worksheet for the letter X: a big model Xx, rows of dotted uppercase and lowercase X to trace, the word Xylophone to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-x-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-y-tracing-worksheet",
+"cat": "kids",
+"title": "Letter Y Tracing Worksheet",
+"short": "Trace big and small Yy, the word \"Yo-yo\", and find the letter.",
+"long": "A one-page worksheet for the letter Y: a big model Yy, rows of dotted uppercase and lowercase Y to trace, the word Yo-yo to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-y-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "letter-z-tracing-worksheet",
+"cat": "kids",
+"title": "Letter Z Tracing Worksheet",
+"short": "Trace big and small Zz, the word \"Zebra\", and find the letter.",
+"long": "A one-page worksheet for the letter Z: a big model Zz, rows of dotted uppercase and lowercase Z to trace, the word Zebra to trace, a letter hunt, and blank lines to write alone. Ages 3 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/letter-z-tracing-worksheet.pdf"
+}
+],
+"tags": [
+"alphabet",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "printable-mazes-easy",
+"cat": "kids",
+"title": "Easy Printable Mazes",
+"short": "Three easy mazes on 8\u00d78 grids for ages 4 to 6.",
+"long": "Three different easy mazes, one per page, each with a clear start and finish. Great for quiet time, travel and building problem-solving skills. Ages 4 to 6.",
+"files": [
+{
+"label": "Download PDF (3 pages)",
+"path": "kids/printable-mazes-easy.pdf"
+}
+],
+"tags": [
+"puzzles",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "printable-mazes-medium",
+"cat": "kids",
+"title": "Medium Printable Mazes",
+"short": "Three medium mazes on 14\u00d714 grids for ages 6 to 8.",
+"long": "Three different medium mazes, one per page, each with a clear start and finish. Great for quiet time, travel and building problem-solving skills. Ages 6 to 8.",
+"files": [
+{
+"label": "Download PDF (3 pages)",
+"path": "kids/printable-mazes-medium.pdf"
+}
+],
+"tags": [
+"puzzles",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "printable-mazes-hard",
+"cat": "kids",
+"title": "Hard Printable Mazes",
+"short": "Three hard mazes on 22\u00d722 grids for ages 8 and up.",
+"long": "Three different hard mazes, one per page, each with a clear start and finish. Great for quiet time, travel and building problem-solving skills. Ages 8 and up.",
+"files": [
+{
+"label": "Download PDF (3 pages)",
+"path": "kids/printable-mazes-hard.pdf"
+}
+],
+"tags": [
+"puzzles",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "mandala-coloring-pages-simple",
+"cat": "kids",
+"title": "Simple Mandala Coloring Pages",
+"short": "4 simple mandalas to color, for kids ages 4 and up.",
+"long": "4 symmetrical mandala designs, one per page, with bold, simple shapes. Coloring mandalas is calming, screen-free and great for focus. For kids ages 4 and up.",
+"files": [
+{
+"label": "Download PDF (4 pages)",
+"path": "kids/mandala-coloring-pages-simple.pdf"
+}
+],
+"tags": [
+"coloring",
+"screen-free",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "mandala-coloring-pages-detailed",
+"cat": "kids",
+"title": "Detailed Mandala Coloring Pages",
+"short": "4 detailed mandalas to color, for older kids and adults.",
+"long": "4 symmetrical mandala designs, one per page, with fine, detailed rings. Coloring mandalas is calming, screen-free and great for focus. For older kids and adults.",
+"files": [
+{
+"label": "Download PDF (4 pages)",
+"path": "kids/mandala-coloring-pages-detailed.pdf"
+}
+],
+"tags": [
+"coloring",
+"screen-free",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "addition-within-10",
+"cat": "kids",
+"title": "Addition Within 10",
+"short": "Simple sums up to 10 for early learners.",
+"long": "Two pages with 30 problems each. Simple sums up to 10 for early learners. Ages 4 to 6.",
+"files": [
+{
+"label": "Download PDF (2 pages)",
+"path": "kids/addition-within-10.pdf"
+}
+],
+"tags": [
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "subtraction-within-10",
+"cat": "kids",
+"title": "Subtraction Within 10",
+"short": "Take-away facts within 10.",
+"long": "Two pages with 30 problems each. Take-away facts within 10. Ages 5 to 7.",
+"files": [
+{
+"label": "Download PDF (2 pages)",
+"path": "kids/subtraction-within-10.pdf"
+}
+],
+"tags": [
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "addition-within-20",
+"cat": "kids",
+"title": "Addition Within 20",
+"short": "Sums up to 20 to build number fluency.",
+"long": "Two pages with 30 problems each. Sums up to 20 to build number fluency. Ages 6 to 7.",
+"files": [
+{
+"label": "Download PDF (2 pages)",
+"path": "kids/addition-within-20.pdf"
+}
+],
+"tags": [
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "multiplication-practice",
+"cat": "kids",
+"title": "Multiplication Practice",
+"short": "Mixed times-table facts from 2 to 10.",
+"long": "Two pages with 30 problems each. Mixed times-table facts from 2 to 10. Ages 7 to 9.",
+"files": [
+{
+"label": "Download PDF (2 pages)",
+"path": "kids/multiplication-practice.pdf"
+}
+],
+"tags": [
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "multiplication-chart-1-12",
+"cat": "kids",
+"title": "Multiplication Chart 1 to 12",
+"short": "A colorful 12\u00d712 times table chart.",
+"long": "A bright, easy-to-read multiplication chart from 1 to 12, with the square numbers highlighted. Stick it by the study desk. Ages 7 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/multiplication-chart-1-12.pdf"
+}
+],
+"tags": [
+"math"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "animals-word-search",
+"cat": "kids",
+"title": "Animals Word Search for Kids",
+"short": "Find 12 animals words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 animals words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/animals-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "space-word-search",
+"cat": "kids",
+"title": "Space Word Search for Kids",
+"short": "Find 12 space words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 space words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/space-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "ocean-word-search",
+"cat": "kids",
+"title": "Ocean Word Search for Kids",
+"short": "Find 12 ocean words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 ocean words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/ocean-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "food-word-search",
+"cat": "kids",
+"title": "Food Word Search for Kids",
+"short": "Find 12 food words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 food words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/food-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "weather-word-search",
+"cat": "kids",
+"title": "Weather Word Search for Kids",
+"short": "Find 12 weather words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 weather words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/weather-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "sports-word-search",
+"cat": "kids",
+"title": "Sports Word Search for Kids",
+"short": "Find 12 sports words hidden in the grid.",
+"long": "A 12\u00d712 word search with 12 sports words going across, down and diagonally, plus a checklist. Ages 6 and up.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/sports-word-search.pdf"
+}
+],
+"tags": [
+"puzzles",
+"word search"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "sudoku-for-kids-4x4",
+"cat": "kids",
+"title": "4\u00d74 Sudoku for Kids",
+"short": "Four beginner 4\u00d74 sudoku puzzles on one page.",
+"long": "Four small sudoku puzzles using the numbers 1 to 4. A fun way to build logic skills. Ages 5 to 7.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/sudoku-for-kids-4x4.pdf"
+}
+],
+"tags": [
+"puzzles",
+"logic"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "sudoku-for-kids-6x6",
+"cat": "kids",
+"title": "6\u00d76 Sudoku for Kids",
+"short": "Four beginner 6\u00d76 sudoku puzzles on one page.",
+"long": "Four small sudoku puzzles using the numbers 1 to 6. A fun way to build logic skills. Ages 7 to 10.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/sudoku-for-kids-6x6.pdf"
+}
+],
+"tags": [
+"puzzles",
+"logic"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "tic-tac-toe-and-dots-and-boxes",
+"cat": "kids",
+"title": "Tic-Tac-Toe and Dots and Boxes",
+"short": "Two classic pencil games: 9 tic-tac-toe boards and a dots grid.",
+"long": "Page one has nine colorful tic-tac-toe boards. Page two is a big dots-and-boxes grid. Perfect for restaurants, travel and rainy days. Ages 4 and up.",
+"files": [
+{
+"label": "Download PDF (2 pages)",
+"path": "kids/tic-tac-toe-and-dots-and-boxes.pdf"
+}
+],
+"tags": [
+"games",
+"screen-free"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "sight-word-flash-cards",
+"cat": "kids",
+"title": "Sight Word Flash Cards",
+"short": "35 common sight words for Pre-K and Kindergarten.",
+"long": "35 high-frequency words on colorful cut-out cards, 12 per page. Use them for flash-card drills, memory games or a word wall. Ages 4 to 6.",
+"files": [
+{
+"label": "Download PDF (3 pages)",
+"path": "kids/sight-word-flash-cards.pdf"
+}
+],
+"tags": [
+"reading",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "number-tracing-11-to-20",
+"cat": "kids",
+"title": "Number Tracing 11 to 20",
+"short": "Trace the teen numbers and 20, then write them alone.",
+"long": "Each row shows a colorful model number, four dotted copies to trace and a line to write it alone. Ages 4 to 6.",
+"files": [
+{
+"label": "Download PDF",
+"path": "kids/number-tracing-11-to-20.pdf"
+}
+],
+"tags": [
+"math",
+"preschool"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "monthly-planner",
+"cat": "planners",
+"title": "Undated Monthly Planner",
+"short": "A month grid with goals and notes, in bright colors.",
+"long": "Write in any month and year. Big date boxes, a goals checklist and a notes column on one landscape page. Reuse it every month.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/monthly-planner-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/monthly-planner-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/monthly-planner-lilac.pdf"
+}
+],
+"tags": [
+"planner",
+"monthly"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "weekly-meal-planner",
+"cat": "planners",
+"title": "Weekly Meal Planner and Grocery List",
+"short": "Plan breakfast, lunch, dinner and snacks for 7 days.",
+"long": "Plan the week of meals, then write your shopping list on the same page. Saves money, time and the daily \"what's for dinner?\" question.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/weekly-meal-planner-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/weekly-meal-planner-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/weekly-meal-planner-lilac.pdf"
+}
+],
+"tags": [
+"meal planning",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "grocery-list",
+"cat": "planners",
+"title": "Grocery Shopping List",
+"short": "A checklist sorted by store section.",
+"long": "Nine sections from fruit and veg to household supplies, with check boxes, so you get round the shop faster and forget nothing.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/grocery-list-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/grocery-list-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/grocery-list-lilac.pdf"
+}
+],
+"tags": [
+"shopping",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "workout-tracker",
+"cat": "planners",
+"title": "Workout and Fitness Tracker",
+"short": "Log workouts, sets, time and energy for a month.",
+"long": "Track every session with sets, reps and time, set monthly fitness goals and note your measurements. Great for a New Year fitness reset.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/workout-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/workout-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/workout-tracker-lilac.pdf"
+}
+],
+"tags": [
+"fitness",
+"new year",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "reading-log",
+"cat": "planners",
+"title": "Reading Log",
+"short": "Track every book with dates and a rating.",
+"long": "A simple list to record each book you read: title, author, start and finish dates and your star rating. For kids, students and book clubs.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/reading-log-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/reading-log-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/reading-log-lilac.pdf"
+}
+],
+"tags": [
+"reading",
+"books"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "gratitude-journal",
+"cat": "planners",
+"title": "Daily Gratitude Journal Page",
+"short": "Five prompts for a calmer, happier day.",
+"long": "Gratitude, smiles, kind acts, tomorrow's intention and little wins, plus a mood check. Print a stack and keep them by your bed.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/gratitude-journal-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/gratitude-journal-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/gratitude-journal-lilac.pdf"
+}
+],
+"tags": [
+"self-care",
+"journal",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "goal-planner",
+"cat": "planners",
+"title": "Goal Planner",
+"short": "Turn one big goal into clear action steps.",
+"long": "Write the goal, why it matters, a deadline and reward, the action steps, and color the progress bar as you go. Perfect for New Year resolutions.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/goal-planner-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/goal-planner-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/goal-planner-lilac.pdf"
+}
+],
+"tags": [
+"goals",
+"new year",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "cleaning-schedule",
+"cat": "planners",
+"title": "Weekly Cleaning Schedule",
+"short": "Twelve household tasks with a box for every day.",
+"long": "Tick off daily and weekly chores, share the load with the family and keep the house under control. Blank rows let you add your own tasks.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/cleaning-schedule-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/cleaning-schedule-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/cleaning-schedule-lilac.pdf"
+}
+],
+"tags": [
+"home",
+"cleaning"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "travel-packing-list",
+"cat": "planners",
+"title": "Travel Packing List",
+"short": "Six sections so nothing gets left behind.",
+"long": "Clothes, toiletries, documents, tech, kids' things and last-minute jobs, with spare lines for your own items. For holidays, business trips and road trips.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/travel-packing-list-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/travel-packing-list-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/travel-packing-list-lilac.pdf"
+}
+],
+"tags": [
+"travel",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "mood-tracker-year-in-pixels",
+"cat": "planners",
+"title": "2027 Mood Tracker (Year in Pixels)",
+"short": "Color one square for every day of 2027.",
+"long": "Pick a color for your mood each day and watch the year fill up. A simple, beautiful way to notice patterns. Includes a six-color key.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/mood-tracker-year-in-pixels-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/mood-tracker-year-in-pixels-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/mood-tracker-year-in-pixels-lilac.pdf"
+}
+],
+"tags": [
+"self-care",
+"2027",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "water-and-sleep-tracker",
+"cat": "planners",
+"title": "Water and Sleep Tracker",
+"short": "Fill a glass for each drink and shade your sleep hours.",
+"long": "A month on one page: eight water circles and a 12-hour sleep bar for every day. Small habits, big difference.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/water-and-sleep-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/water-and-sleep-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/water-and-sleep-tracker-lilac.pdf"
+}
+],
+"tags": [
+"health",
+"habits"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "self-care-checklist",
+"cat": "planners",
+"title": "Weekly Self-Care Checklist",
+"short": "Ten simple habits to look after yourself.",
+"long": "Water, sleep, movement, fresh air, friends and fun, with a box for each day and space to note what you're proud of.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/self-care-checklist-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/self-care-checklist-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/self-care-checklist-lilac.pdf"
+}
+],
+"tags": [
+"self-care",
+"habits"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "project-planner",
+"cat": "planners",
+"title": "Project Planner",
+"short": "Goal, deadline, budget and a task list with owners.",
+"long": "Plan any project, from a home renovation to a school assignment or side business. Track each task with an owner, due date and status.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/project-planner-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/project-planner-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/project-planner-lilac.pdf"
+}
+],
+"tags": [
+"work",
+"productivity"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "meeting-notes",
+"cat": "planners",
+"title": "Meeting Notes Template",
+"short": "Agenda, notes and action items with owners.",
+"long": "A clean page for any meeting: who was there, what was said and who does what by when.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/meeting-notes-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/meeting-notes-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/meeting-notes-lilac.pdf"
+}
+],
+"tags": [
+"work",
+"productivity"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "birthday-tracker",
+"cat": "planners",
+"title": "Birthday Tracker",
+"short": "All twelve months on one page for birthdays and anniversaries.",
+"long": "Write every family and friend birthday once, keep it on the fridge and never miss a card again. Pair it with our card maker.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/birthday-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/birthday-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/birthday-tracker-lilac.pdf"
+}
+],
+"tags": [
+"family",
+"birthdays"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "baby-feeding-and-sleep-log",
+"cat": "planners",
+"title": "Baby Feeding and Sleep Log",
+"short": "Track feeds, nappies and naps for the day.",
+"long": "A simple daily log for new parents: feeding times and amounts, nappy changes, sleep and notes, plus space for questions for the doctor.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/baby-feeding-and-sleep-log-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/baby-feeding-and-sleep-log-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/baby-feeding-and-sleep-log-lilac.pdf"
+}
+],
+"tags": [
+"baby",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "pet-care-tracker",
+"cat": "planners",
+"title": "Pet Care Tracker",
+"short": "Meals, walks, grooming and meds for the week.",
+"long": "Share pet duties with the whole family: a weekly chart for food, water, walks, brushing and medicine, plus vet notes.",
+"files": [
+{
+"label": "Coral",
+"path": "planners/pet-care-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "planners/pet-care-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "planners/pet-care-tracker-lilac.pdf"
+}
+],
+"tags": [
+"pets",
+"family"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "cornell-notes",
+"cat": "study",
+"title": "Cornell Notes Template",
+"short": "The proven note-taking layout: cues, notes and summary.",
+"long": "Take notes on the right, write key questions on the left, and summarise at the bottom. One of the most effective ways to study and revise.",
+"files": [
+{
+"label": "Coral",
+"path": "study/cornell-notes-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "study/cornell-notes-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "study/cornell-notes-lilac.pdf"
+}
+],
+"tags": [
+"students",
+"note taking"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "grade-tracker",
+"cat": "study",
+"title": "Grade Tracker",
+"short": "Record every test and assignment score by subject.",
+"long": "See how you're doing in every subject, spot where to focus and celebrate improvement.",
+"files": [
+{
+"label": "Coral",
+"path": "study/grade-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "study/grade-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "study/grade-tracker-lilac.pdf"
+}
+],
+"tags": [
+"students"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "vocabulary-log",
+"cat": "study",
+"title": "Vocabulary Log",
+"short": "New word, meaning and a sentence to remember it.",
+"long": "Build your vocabulary for English, a new language or exams by writing each new word, its meaning and your own example sentence.",
+"files": [
+{
+"label": "Coral",
+"path": "study/vocabulary-log-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "study/vocabulary-log-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "study/vocabulary-log-lilac.pdf"
+}
+],
+"tags": [
+"students",
+"language"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "class-timetable",
+"cat": "study",
+"title": "Class Timetable",
+"short": "A weekly school timetable for six days and eight periods.",
+"long": "Fill in subjects, rooms and teachers for each period. Works for school, college and coaching classes.",
+"files": [
+{
+"label": "Coral",
+"path": "study/class-timetable-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "study/class-timetable-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "study/class-timetable-lilac.pdf"
+}
+],
+"tags": [
+"students",
+"school"
+],
+"w": 640,
+"h": 495
+},
+{
+"slug": "homework-planner",
+"cat": "study",
+"title": "Weekly Homework Planner",
+"short": "Three homework slots per day, Monday to Saturday.",
+"long": "Write down every piece of homework with its due date and tick it off when it's done. Keeps school weeks calm and organised.",
+"files": [
+{
+"label": "Coral",
+"path": "study/homework-planner-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "study/homework-planner-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "study/homework-planner-lilac.pdf"
+}
+],
+"tags": [
+"students",
+"school"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "no-spend-challenge",
+"cat": "finance",
+"title": "No-Spend Challenge Tracker",
+"short": "Color each day you spend nothing extra.",
+"long": "A 31-day challenge to break spending habits. Color the circle on every no-spend day and note what you saved. A popular January reset.",
+"files": [
+{
+"label": "Coral",
+"path": "finance/no-spend-challenge-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "finance/no-spend-challenge-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "finance/no-spend-challenge-lilac.pdf"
+}
+],
+"tags": [
+"savings",
+"new year",
+"trending"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "subscription-tracker",
+"cat": "finance",
+"title": "Subscription Tracker",
+"short": "List every subscription, its cost and renewal date.",
+"long": "Streaming, apps, gym, cloud storage. Write them all down and decide which to keep. Most people find at least one to cancel.",
+"files": [
+{
+"label": "Coral",
+"path": "finance/subscription-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "finance/subscription-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "finance/subscription-tracker-lilac.pdf"
+}
+],
+"tags": [
+"budget",
+"savings"
+],
+"w": 495,
+"h": 640
+},
+{
+"slug": "sinking-funds-tracker",
+"cat": "finance",
+"title": "Sinking Funds Tracker",
+"short": "Save for six goals at once, one circle at a time.",
+"long": "Set up funds for holidays, gifts, car repairs or festivals. Each fund has 20 circles to color as you save towards the goal.",
+"files": [
+{
+"label": "Coral",
+"path": "finance/sinking-funds-tracker-coral.pdf"
+},
+{
+"label": "Sky",
+"path": "finance/sinking-funds-tracker-sky.pdf"
+},
+{
+"label": "Lilac",
+"path": "finance/sinking-funds-tracker-lilac.pdf"
+}
+],
+"tags": [
+"savings",
+"budget"
 ],
 "w": 495,
 "h": 640
@@ -1011,7 +2832,7 @@
 {
 "slug": "cards",
 "name": "Cards & gift tags",
-"desc": "Vibrant cards for Christmas, birthdays, Diwali, New Year and more. Personalise them online or print and write.",
+"desc": "Vibrant cards for Christmas, birthdays, Diwali, Eid, Holi, Rakhi, anniversaries and more. Personalise them online or print and write.",
 "color": "#9b5de5"
 },
 {

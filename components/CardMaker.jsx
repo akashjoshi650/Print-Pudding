@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { drawCard, FONTS, DEFAULTS } from '@/lib/cardRender';
 import { fredoka, nunito, greatVibes, dmSerif } from '@/app/fonts';
 
-const OCC = { christmas: 'Christmas', birthday: 'Birthday', 'thank-you': 'Thank you', 'new-year': 'New Year', diwali: 'Diwali', congratulations: 'Congrats', valentine: "Valentine's" };
+const OCC = { christmas: 'Christmas', birthday: 'Birthday', 'thank-you': 'Thank you', 'new-year': 'New Year', diwali: 'Diwali', congratulations: 'Congrats', valentine: "Valentine's", anniversary: 'Anniversary', 'get-well': 'Get well', 'new-baby': 'New baby', graduation: 'Graduation', eid: 'Eid', holi: 'Holi', rakhi: 'Rakhi', 'mothers-day': "Mother's Day", 'fathers-day': "Father's Day", easter: 'Easter', halloween: 'Halloween' };
 const FAM = { script: greatVibes.style.fontFamily, playful: fredoka.style.fontFamily, elegant: dmSerif.style.fontFamily, body: nunito.style.fontFamily };
 const SWATCH = ['#ffffff', '#1d1d2c', '#b3202a', '#1f6b3a', '#ffd23f', '#8338ec', '#ff006e'];
 

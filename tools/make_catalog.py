@@ -17,6 +17,20 @@ NAMES={'tree':('christmas-tree-card','Christmas Tree Card','A glowing tree with 
 'congrats':('congratulations-trophy-card','Congratulations Trophy Card','A golden trophy and confetti for graduations, new jobs and big wins.'),
 'hearts':('valentine-hearts-card','Valentine Hearts Card','A big heart surrounded by floating hearts on bold pink.')}
 OCC={'christmas':'Christmas','birthday':'birthday','thank-you':'thank-you','new-year':'New Year','diwali':'Diwali','congratulations':'congratulations','valentine':"Valentine's Day"}
+
+NAMES.update({'stars':('birthday-superstar-card','Birthday Superstar Card','A big star and a burst of confetti stars for a birthday superstar.'),
+'anniversary':('anniversary-rings-card','Anniversary Rings Card','Two golden rings and a little heart on an elegant night-blue background.'),
+'getwell':('get-well-soon-sunshine-card','Get Well Soon Sunshine Card','A smiling sun and fluffy clouds to brighten a recovery.'),
+'newbaby':('new-baby-welcome-card','New Baby Welcome Card','A sweet pram, moon and stars to welcome a little one.'),
+'graduation':('graduation-cap-card','Graduation Cap Card','A cap, diploma and confetti for the class of 2027.'),
+'eid':('eid-mubarak-card','Eid Mubarak Card','A crescent moon, glowing lanterns and a golden mosque.'),
+'holi':('happy-holi-colors-card','Happy Holi Colors Card','Bursts of pink, blue, yellow and green gulal for the festival of colors.'),
+'rakhi':('raksha-bandhan-rakhi-card','Raksha Bandhan Rakhi Card','A bright flower rakhi on a red thread for brothers and sisters.'),
+'mothers':('mothers-day-flowers-card','Mother\'s Day Flowers Card','Pink blooms and tiny hearts to say thank you, Mum.'),
+'fathers':('fathers-day-card','Father\'s Day Card','A smart shirt and tie on a cool teal background for Dad.'),
+'easter':('easter-eggs-card','Easter Eggs Card','Pastel painted eggs in the spring grass.'),
+'halloween':('halloween-pumpkin-card','Halloween Pumpkin Card','A grinning jack-o\'-lantern under a full moon.')})
+OCC.update({'anniversary':'anniversary','get-well':'get-well-soon','new-baby':'new baby','graduation':'graduation','eid':'Eid','holi':'Holi','rakhi':'Raksha Bandhan','mothers-day':"Mother's Day",'fathers-day':"Father's Day",'easter':'Easter','halloween':'Halloween'})
 prods=[]
 for p in P:
     if p[0] in OLD: continue
@@ -30,10 +44,14 @@ for k,(slug,title,short) in NAMES.items():
 # put cards first in the cards category, gift tags last
 gt=[p for p in prods if p['slug']=='gift-tags']; prods=[p for p in prods if p['slug']!='gift-tags']
 prods=prods+cards+gt
+seen={p['slug'] for p in prods}
+for fn in ['/root/gen4/out/kids4.json','/root/gen4/out/plan4.json']:
+    for q in json.load(open(fn)):
+        assert q['slug'] not in seen,q['slug']; seen.add(q['slug']); prods.append(q)
 for p in prods:
     im=Image.open(f"/root/pp/public/img/{p['slug']}.webp"); p['w'],p['h']=im.size
 cats=[dict(slug=c[0],name=c[1],desc=c[2],color=c[3]) for c in CATS]
-cats[[c['slug'] for c in cats].index('cards')].update(name='Cards & gift tags',desc='Vibrant cards for Christmas, birthdays, Diwali, New Year and more. Personalise them online or print and write.')
+cats[[c['slug'] for c in cats].index('cards')].update(name='Cards & gift tags',desc='Vibrant cards for Christmas, birthdays, Diwali, Eid, Holi, Rakhi, anniversaries and more. Personalise them online or print and write.')
 feat=['christmas-tree-card','morning-routine-chart','2027-wall-calendar','birthday-balloons-card','winter-new-year-activity-pack','monthly-budget-planner','new-year-2027-fireworks-card','daily-planner']
 json.dump(dict(products=prods,cats=cats,featured=feat),open('/root/pp/data/catalog.json','w'),indent=0)
 print(len(prods))
