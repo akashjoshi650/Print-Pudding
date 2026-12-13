@@ -32,10 +32,9 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
 .card{background:var(--card);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 2px 0 var(--line),0 8px 24px rgba(30,20,60,.07);transition:transform .15s}
 .card:hover{transform:translateY(-4px) rotate(-.5deg)}
-.thumb{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:18px 18px 0;height:230px;overflow:hidden;display:flex;justify-content:center}
-.thumb img.land{align-self:center;margin-bottom:18px;border-radius:6px;max-height:190px;width:auto}
-.thumb img.port{width:100%}
-.thumb img{border-radius:6px 6px 0 0;box-shadow:0 4px 14px rgba(0,0,0,.12);background:#fff}
+.thumb{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:16px;height:262px;display:flex;align-items:center;justify-content:center}
+.thumb img{flex:none;width:auto;height:auto;max-width:100%;max-height:230px;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.14);background:#fff;transition:transform .2s}
+.card:hover .thumb img{transform:scale(1.03) rotate(-1deg)}
 .cbody{padding:14px 16px 18px}.cbody p{margin:0;font-size:15px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--c,var(--coral));margin-bottom:4px}
 .span{grid-column:1/-1}
