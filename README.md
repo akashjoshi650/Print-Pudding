@@ -8,7 +8,7 @@ This repository is the ready-to-host static site. The site root is the repositor
 - `files/`: the printable PDFs
 - `img/`: preview images
 - `sitemap.xml`, `robots.txt`, `ads.txt`: SEO and ads files (fill in `ads.txt` after AdSense approval)
-- `tools/`: Python scripts that generate the PDFs (`make*.py`) and the site (`build.py`, `products.py`, `style.css`)
+- `tools/`: Python scripts that generate the PDFs (`make*.py`) and the site (`build.py`, `products.py`, `style.css`, `assets/` for icons, fonts and `vercel.json`)
 
 ## Rebuilding
 
@@ -19,3 +19,7 @@ python3 tools/build.py <output-folder> prod
 ```
 
 `build.py` reads the PDFs from a `printables` folder (`SRC` at the top of the file).
+
+## Custom domain
+
+`SITE_URL` in `tools/build.py` is set to the Vercel address for now. Once printpudding.com is connected in Vercel, change it to `https://www.printpudding.com` and rebuild, so the canonical tags, social tags and sitemap use the real domain.
