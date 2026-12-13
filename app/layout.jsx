@@ -2,6 +2,7 @@ import Link from 'next/link';
 import './globals.css';
 import { fredoka, nunito, greatVibes, dmSerif } from './fonts';
 import { SITE_URL, SITE_NAME, cats, ld } from '@/lib/site';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -34,6 +35,7 @@ export default function RootLayout({ children }) {
         <footer><div className="wrap"><div><Logo /><p>Free printables for busy families, students and planners. Print at home, as many times as you like.</p></div>
           <div className="flinks"><Link href="/make/">Card maker</Link><Link href="/about/">About</Link><Link href="/contact/">Request a template</Link><Link href="/privacy-policy/">Privacy policy</Link><Link href="/terms/">Terms of use</Link></div></div>
           <div className="wrap small">© {new Date().getFullYear()} {SITE_NAME}. Free for personal and classroom use.</div></footer>
+        <Analytics />
       </body>
     </html>
   );
