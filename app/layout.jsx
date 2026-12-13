@@ -10,6 +10,7 @@ export const metadata = {
   robots: { index: true, follow: true, 'max-image-preview': 'large' },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }, { url: '/favicon-32.png', sizes: '32x32' }], apple: '/apple-touch-icon.png' },
   manifest: '/site.webmanifest',
+  other: { 'google-adsense-account': 'ca-pub-6418600970208126' },
 };
 export const viewport = { themeColor: '#ffd84d' };
 
@@ -18,8 +19,11 @@ const Logo = () => (<Link className="logo" href="/"><img className="mark" src="/
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${fredoka.variable} ${nunito.variable} ${greatVibes.variable} ${dmSerif.variable}`}>
+      <head>
+        {/* Google AdSense (auto ads) */}
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6418600970208126" crossOrigin="anonymous" />
+      </head>
       <body>
-        {/* ADSENSE: add the AdSense auto-ads script here after approval (next/script, strategy="afterInteractive") */}
         <script type="application/ld+json" dangerouslySetInnerHTML={ld({ '@context': 'https://schema.org', '@type': 'Organization', name: SITE_NAME, url: `${SITE_URL}/`, logo: `${SITE_URL}/apple-touch-icon.png` })} />
         <header className="top"><div className="wrap"><Logo />
           <nav className="scroll">

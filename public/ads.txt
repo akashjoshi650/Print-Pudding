@@ -1,2 +1,1 @@
-# After AdSense approval, replace this line with:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-6418600970208126, DIRECT, f08c47fec0942fa0
