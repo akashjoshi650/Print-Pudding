@@ -16,7 +16,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.logo{font-family:Fredoka,Nunito,sans-serif;line-height:1.08;margin:0 0 .4em}
 h1{font-size:clamp(34px,5vw,54px);font-weight:700}h2{font-size:clamp(26px,3vw,34px);font-weight:600;margin-top:1.4em}h3{font-size:19px;font-weight:600}
-a{color:inherit}img{max-width:100%;display:block}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 .scroll{overflow-x:auto;display:flex;gap:6px}.scroll a{flex:none}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
@@ -31,18 +31,20 @@ a{color:inherit}img{max-width:100%;display:block}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-family:Fredoka,sans-serif;font-size:18px;box-shadow:0 4px 0 #c9472b;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}.btn.alt{background:var(--teal);box-shadow:0 4px 0 #0b7069}
 .collage{position:relative;height:440px}
-.collage img{position:absolute;width:46%;border-radius:10px;box-shadow:0 14px 30px rgba(40,20,0,.22);background:#fff;border:6px solid #fff}
+.collage img{position:absolute;height:auto!important;width:46%;border-radius:10px;box-shadow:0 14px 30px rgba(40,20,0,.22);background:#fff;border:6px solid #fff}
 .s0{left:2%;top:4%;transform:rotate(-7deg);width:62%!important}.s1{right:0;top:0;transform:rotate(6deg)}.s2{left:8%;bottom:0;transform:rotate(4deg);width:34%!important}.s3{right:6%;bottom:2%;transform:rotate(-5deg);width:38%!important}.s4{left:40%;top:30%;transform:rotate(-2deg);width:30%!important}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
 .cat{display:flex;gap:16px;align-items:center;padding:16px;border-radius:20px;background:color-mix(in srgb,var(--c) 14%,var(--bg));text-decoration:none;border:2px solid transparent;transition:border-color .15s,transform .15s}
 .cat:hover{border-color:var(--c);transform:translateY(-3px)}
-.cat img{width:86px;height:110px;object-fit:cover;object-position:top;border-radius:8px;transform:rotate(-4deg);box-shadow:0 6px 14px rgba(0,0,0,.15);flex:none;background:#fff}
+.cat img{width:86px;height:110px!important;object-fit:cover;object-position:top;border-radius:8px;transform:rotate(-4deg);box-shadow:0 6px 14px rgba(0,0,0,.15);flex:none;background:#fff}
 .cat h3{color:var(--ink)}.cat p{margin:0 0 6px;font-size:15px;color:var(--mute)}.cat span{font-weight:700;color:var(--c);font-size:14px}
 .band{background:var(--soft);padding:20px 0 48px;margin-top:40px}.lead{font-size:19px;color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
 .card{background:var(--card);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 2px 0 var(--line),0 8px 24px rgba(30,20,60,.07);transition:transform .15s}
 .card:hover{transform:translateY(-4px) rotate(-.5deg)}
-.thumb{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:18px 18px 0;height:230px;overflow:hidden}
+.thumb{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:18px 18px 0;height:230px;overflow:hidden;display:flex;justify-content:center}
+.thumb img.land{align-self:center;margin-bottom:18px;border-radius:6px;max-height:190px;width:auto}
+.thumb img.port{width:100%}
 .thumb img{border-radius:6px 6px 0 0;box-shadow:0 4px 14px rgba(0,0,0,.12);background:#fff}
 .cbody{padding:14px 16px 18px}.cbody p{margin:0;font-size:15px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--c,var(--coral));margin-bottom:4px}
@@ -51,7 +53,7 @@ a{color:inherit}img{max-width:100%;display:block}
 .chead{background:color-mix(in srgb,var(--c) 22%,var(--bg));padding:40px 0;margin-bottom:28px}.chead p{font-size:19px;max-width:40em}
 .crumb,.crumbs{font-size:15px;color:var(--mute)}.crumbs{margin:24px 0}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
-.pimg{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:28px;border-radius:24px}.pimg img{border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.15);background:#fff;margin:auto}
+.pimg{background:color-mix(in srgb,var(--c) 18%,var(--bg));padding:28px;border-radius:24px}.pimg img{max-height:640px;width:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.15);background:#fff;margin:auto}
 .dls{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px;align-items:center}.pick{width:100%;margin:0;font-weight:700}
 .btn.dl{background:var(--c);box-shadow:0 4px 0 color-mix(in srgb,var(--c) 70%,#000)}
 .note{font-size:14px;color:var(--mute)}
@@ -74,18 +76,18 @@ a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 <header class="top"><div class="wrap"><a class="logo" href="../../"><img class="mark" src="../../favicon.svg" alt="" width="30" height="30">PrintPudding</a>
 <nav class="scroll"><a href="../../c/kids/">Kids activities</a><a href="../../c/planners/">Planners</a><a href="../../c/finance/">Budget &amp; finance</a><a href="../../c/study/">Study planners</a><a href="../../c/calendars/">2027 calendars</a><a href="../../c/cards/">Cards &amp; gift tags</a><a href="../../c/activity-cards/">Activity cards</a></nav></div></header>
 <main><section class="wrap prod" style="--c:#9b5de5"><div class="crumbs"><a href="../../">Home</a> / <a href="../../c/cards/">Cards &amp; gift tags</a></div>
-<div class="pgrid"><div class="pimg"><img src="../../img/gift-tags.webp" alt="Printable Gift Tags printable preview" width="433" height="560" fetchpriority="high"></div>
+<div class="pgrid"><div class="pimg"><img src="../../img/gift-tags.webp" alt="Printable Gift Tags printable preview" width="495" height="640" fetchpriority="high"></div>
 <div class="pinfo"><span class="tag">Cards &amp; gift tags</span><h1>Printable Gift Tags</h1><p class="lead">12 tags: For you, With love, Merry Christmas, Happy Birthday and more.</p><p>Print on card stock, cut along the dashed lines and punch a hole at the circle. To and From lines on every tag.</p>
 <div class="dls"><a class="btn dl" href="../../files/cards/gift-tags.pdf" download>Download free PDF</a></div>
 
 <a class="pin" href="https://www.pinterest.com/pin/create/button/?url=https://printpudding.vercel.app/p/gift-tags/&media=https://printpudding.vercel.app/img/gift-tags.jpg&description=Printable Gift Tags" target="_blank" rel="noopener">Save to Pinterest</a>
 <div class="tips"><h2>Printing tips</h2><ul><li>Print on Letter or A4 paper and choose "Fit to page".</li><li>Use card stock for cards, tags and games so they last longer.</li><li>Free for personal and classroom use. Please share a link instead of the file.</li></ul></div></div></div>
-<div class="ad wide" aria-label="Advertisement"><!-- AD SLOT: paste your AdSense ad unit code here --><span>Advertisement</span></div><h2>More cards &amp; gift tags</h2><div class="grid"><a class="card" href="../../p/thank-you-card/" style="--c:#9b5de5"><div class="thumb"><img src="../../img/thank-you-card.webp" alt="Printable Thank You Card preview" width="560" height="433" loading="lazy" decoding="async"></div>
-<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Thank You Card</h3><p>A soft sage fold-in-half card with a lined inside.</p></div></a><a class="card" href="../../p/happy-birthday-card/" style="--c:#9b5de5"><div class="thumb"><img src="../../img/happy-birthday-card.webp" alt="Printable Birthday Card preview" width="560" height="433" loading="lazy" decoding="async"></div>
-<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Birthday Card</h3><p>A blush card with confetti dots and elegant script.</p></div></a><a class="card" href="../../p/merry-christmas-card/" style="--c:#9b5de5"><div class="thumb"><img src="../../img/merry-christmas-card.webp" alt="Printable Christmas Card preview" width="560" height="433" loading="lazy" decoding="async"></div>
-<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Christmas Card</h3><p>Merry Christmas and a happy new year, in calm sage.</p></div></a><a class="card" href="../../p/happy-new-year-2027-card/" style="--c:#9b5de5"><div class="thumb"><img src="../../img/happy-new-year-2027-card.webp" alt="Happy New Year 2027 Card preview" width="560" height="433" loading="lazy" decoding="async"></div>
+<div class="ad wide" aria-label="Advertisement"><!-- AD SLOT: paste your AdSense ad unit code here --><span>Advertisement</span></div><h2>More cards &amp; gift tags</h2><div class="grid"><a class="card" href="../../p/thank-you-card/" style="--c:#9b5de5"><div class="thumb"><img class="port" src="../../img/thank-you-card.webp" alt="Printable Thank You Card preview" width="414" height="640" loading="lazy" decoding="async"></div>
+<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Thank You Card</h3><p>A soft sage fold-in-half card with a lined inside.</p></div></a><a class="card" href="../../p/happy-birthday-card/" style="--c:#9b5de5"><div class="thumb"><img class="port" src="../../img/happy-birthday-card.webp" alt="Printable Birthday Card preview" width="414" height="640" loading="lazy" decoding="async"></div>
+<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Birthday Card</h3><p>A blush card with confetti dots and elegant script.</p></div></a><a class="card" href="../../p/merry-christmas-card/" style="--c:#9b5de5"><div class="thumb"><img class="port" src="../../img/merry-christmas-card.webp" alt="Printable Christmas Card preview" width="414" height="640" loading="lazy" decoding="async"></div>
+<div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Printable Christmas Card</h3><p>Merry Christmas and a happy new year, in calm sage.</p></div></a><a class="card" href="../../p/happy-new-year-2027-card/" style="--c:#9b5de5"><div class="thumb"><img class="port" src="../../img/happy-new-year-2027-card.webp" alt="Happy New Year 2027 Card preview" width="414" height="640" loading="lazy" decoding="async"></div>
 <div class="cbody"><span class="tag">Cards &amp; gift tags</span><h3>Happy New Year 2027 Card</h3><p>Cheers to 2027, in warm sand tones.</p></div></a></div></section></main>
 <footer><div class="wrap"><div><a class="logo" href="../../"><img class="mark" src="../../favicon.svg" alt="" width="30" height="30">PrintPudding</a><p>Free printables for busy families, students and planners. Print at home, as many times as you like.</p></div>
-<div class="flinks"><a href="../../about/">About</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy policy</a><a href="../../terms/">Terms of use</a></div></div>
+<div class="flinks"><a href="../../about/">About</a><a href="../../privacy-policy/">Privacy policy</a><a href="../../terms/">Terms of use</a></div></div>
 <div class="wrap small">© 2026 PrintPudding. Free for personal and classroom use.</div></footer>
 </body></html>
