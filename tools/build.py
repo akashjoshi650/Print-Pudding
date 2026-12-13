@@ -1,7 +1,7 @@
 import sys, os, shutil, subprocess, html, json, datetime
 sys.path.insert(0, os.path.dirname(__file__)); from products import P, CATS, FEATURED
 SRC='/mnt/project-files/printables'; OUT=sys.argv[1]; MODE=sys.argv[2]  # preview | prod
-SITE_NAME='PrintPudding'; SITE_URL='https://printpudding.vercel.app'; EMAIL='hello@printpudding.com'  # change SITE_URL to https://www.printpudding.com once the domain is connected
+SITE_NAME='PrintPudding'; SITE_URL='https://printpudding.vercel.app'; EMAIL='akashjoshirm.aj@gmail.com'  # change SITE_URL to https://www.printpudding.com once the domain is connected
 PREVIEW = MODE=='preview'
 e=html.escape
 shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT)
@@ -50,7 +50,7 @@ def page(title, desc, body, depth, path, og_img=None, ld=None, otype='website'):
 <nav class="scroll">{''.join(f'<a href="{url("c/"+c[0]+"/",depth)}">{e(c[1])}</a>' for c in CATS)}</nav></div></header>
 <main>{body}</main>
 <footer><div class="wrap"><div><a class="logo" href="{url('',depth)}"><img class="mark" src="{'../'*depth}favicon.svg" alt="" width="30" height="30">{SITE_NAME}</a><p>Free printables for busy families, students and planners. Print at home, as many times as you like.</p></div>
-<div class="flinks"><a href="{url('about/',depth)}">About</a><a href="{url('privacy-policy/',depth)}">Privacy policy</a><a href="{url('terms/',depth)}">Terms of use</a></div></div>
+<div class="flinks"><a href="{url('about/',depth)}">About</a><a href="{url('contact/',depth)}">Request a template</a><a href="{url('privacy-policy/',depth)}">Privacy policy</a><a href="{url('terms/',depth)}">Terms of use</a></div></div>
 <div class="wrap small">© {datetime.date.today().year} {SITE_NAME}. Free for personal and classroom use.</div></footer>
 </body></html>'''
 def card(p, depth):
@@ -103,15 +103,17 @@ for p in P:
 def simple(path,title,html_body):
     write(path, page(f'{title} | {SITE_NAME}', f'{title} for {SITE_NAME}.', f'<section class="wrap text"><h1>{title}</h1>{html_body}</section>',1,path))
 simple('about/','About',f'<p>{SITE_NAME} makes simple, good-looking printables that help families, students and busy people get organised and have fun away from screens.</p><p>Every design is made by us. All printables are free for personal and classroom use. The site is supported by ads, which keeps every download free.</p>')
-simple('privacy-policy/','Privacy policy',f'''<p>Last updated: {datetime.date.today():%d %B %Y}</p><h2>What we collect</h2><p>{SITE_NAME} does not ask you to create an account or give us your email to download anything. Like most websites, our hosting provider keeps standard server logs (such as IP address, browser type and pages visited) for security and performance.</p>
+simple('privacy-policy/','Privacy policy',f'''<p>Last updated: {datetime.date.today():%d %B %Y}</p><h2>What we collect</h2><p>{SITE_NAME} does not ask you to create an account or give us your email to download anything. If you email us, we use your email address only to reply to you. Like most websites, our hosting provider keeps standard server logs (such as IP address, browser type and pages visited) for security and performance.</p>
 <h2>Advertising and cookies</h2><p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads">Google Ads Settings</a>. You can also visit <a href="https://www.aboutads.info">www.aboutads.info</a> to opt out of some third-party vendors' cookies. Visitors in the EEA, UK and Switzerland are shown a consent message before personalised ads are used.</p>
 <h2>Analytics</h2><p>We may use privacy-friendly analytics to understand which printables are popular. This data is aggregated and not used to identify you.</p><h2>Children</h2><p>Our kids' printables are made for parents and teachers to print. The site is not directed at children, and we do not knowingly collect personal information from children.</p>
 ''')
+simple('contact/','Request a template',f'''<p>Want a printable we don't have yet, or a <b>custom template</b> made just for you? Planners with your own sections, a chore chart with your kids' names, a budget sheet for your categories, a calendar with your family's birthdays, or worksheets for your class.</p>
+<p>Email us at <a href="mailto:{EMAIL}?subject=Template%20request"><b>{EMAIL}</b></a> and tell us:</p><ul><li>What you'd like (for example, a weekly planner or a chore chart)</li><li>What should be on it</li><li>Any colors or style you like</li></ul><p>We read every message and add the most-requested ideas to the site for free.</p>''')
 simple('terms/','Terms of use','<p>All printables on this site are free for personal, home and classroom use. You may not sell them, redistribute the files, or upload them to other websites. You are welcome to share a link to any page.</p><p>The printables are provided as they are, without warranty.</p>')
 # assets
 shutil.copytree(os.path.join(os.path.dirname(__file__),'assets'),OUT,dirs_exist_ok=True)
 # SEO files
-urls=['']+[f'c/{c[0]}/' for c in CATS]+[f'p/{p[0]}/' for p in P]+['about/','privacy-policy/','terms/']
+urls=['']+[f'c/{c[0]}/' for c in CATS]+[f'p/{p[0]}/' for p in P]+['about/','contact/','privacy-policy/','terms/']
 open(f'{OUT}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{SITE_URL}/{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open(f'{OUT}/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n')
 open(f'{OUT}/ads.txt','w').write('# After AdSense approval, replace this line with:\n# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n')
