@@ -30,6 +30,31 @@ NAMES.update({'stars':('birthday-superstar-card','Birthday Superstar Card','A bi
 'fathers':('fathers-day-card','Father\'s Day Card','A smart shirt and tie on a cool teal background for Dad.'),
 'easter':('easter-eggs-card','Easter Eggs Card','Pastel painted eggs in the spring grass.'),
 'halloween':('halloween-pumpkin-card','Halloween Pumpkin Card','A grinning jack-o\'-lantern under a full moon.')})
+
+NAMES.update({'dino':('dinosaur-birthday-card','Dinosaur Birthday Card','A party-hat dino and balloons for a roar-some birthday.'),
+'unicorn':('unicorn-birthday-card','Unicorn Birthday Card','A sleepy unicorn with a golden horn under a big rainbow.'),
+'rocket':('space-rocket-birthday-card','Space Rocket Birthday Card','A rocket blasting past planets and stars for a little astronaut.'),
+'kitty':('kitty-birthday-card','Kitty Birthday Card','A crowned ginger cat and floating hearts for a purr-fect birthday.'),
+'puppy':('puppy-birthday-card','Puppy Birthday Card','A floppy-eared puppy with balloons and paw prints.'),
+'panda':('panda-birthday-card','Panda Birthday Card','A party panda with confetti and bamboo leaves.'),
+'donut':('sprinkle-donut-birthday-card','Sprinkle Donut Birthday Card','A giant pink donut with sprinkles and a birthday candle.'),
+'icecream':('ice-cream-birthday-card','Ice Cream Birthday Card','A triple-scoop cone with a cherry on top.'),
+'sea':('under-the-sea-birthday-card','Under the Sea Birthday Card','Bright fish, seaweed and a starfish in a deep blue ocean.'),
+'rainbow':('rainbow-birthday-card','Rainbow Birthday Card','A six-color rainbow with smiling clouds and confetti.'),
+'gingerbread':('gingerbread-man-christmas-card','Gingerbread Man Christmas Card','A cheerful gingerbread man with icing and gumdrop buttons.'),
+'reindeer':('reindeer-christmas-card','Red-Nosed Reindeer Christmas Card','A reindeer with a glowing red nose on a snowy night.'),
+'santahat':('santa-hat-christmas-card','Santa Hat Christmas Card','A big fluffy Santa hat with holly on festive green stripes.'),
+'thanksgiving':('thanksgiving-pumpkin-card','Thanksgiving Pumpkin Card','A plump pumpkin among falling autumn leaves.'),
+'hanukkah':('hanukkah-menorah-card','Hanukkah Menorah Card','A glowing golden menorah and Star of David on deep blue.'),
+'lunarnewyear':('lunar-new-year-lanterns-card','Lunar New Year Lanterns Card','Red and gold lanterns for a lucky new year.'),
+'stpatricks':('st-patricks-day-shamrock-card','St. Patrick\'s Day Shamrock Card','A big shamrock and gold coins for a lucky day.'),
+'ganesh':('ganesh-chaturthi-modak-card','Ganesh Chaturthi Modak Card','Marigold torans and a plate of modaks for Ganpati.'),
+'navratri':('navratri-dandiya-card','Navratri Dandiya Card','Dandiya sticks and a bright mandala for nine nights of garba.'),
+'sankranti':('makar-sankranti-kites-card','Makar Sankranti Kites Card','Colorful kites flying high in a sunny sky.'),
+'ramadan':('ramadan-kareem-card','Ramadan Kareem Card','A golden crescent, lanterns and a mosque skyline.'),
+'wedding':('wedding-cake-card','Wedding Cake Card','A three-tier wedding cake with hearts and greenery.'),
+'friendship':('best-friends-card','Best Friends Card','Two happy buddies and a heart for your favorite person.'),
+'goodluck':('good-luck-shooting-star-card','Good Luck Shooting Star Card','A golden shooting star for exams, interviews and big days.')})
 OCC.update({'anniversary':'anniversary','get-well':'get-well-soon','new-baby':'new baby','graduation':'graduation','eid':'Eid','holi':'Holi','rakhi':'Raksha Bandhan','mothers-day':"Mother's Day",'fathers-day':"Father's Day",'easter':'Easter','halloween':'Halloween'})
 prods=[]
 for p in P:
@@ -51,7 +76,7 @@ for fn in ['/root/gen4/out/kids4.json','/root/gen4/out/plan4.json']:
 for p in prods:
     im=Image.open(f"/root/pp/public/img/{p['slug']}.webp"); p['w'],p['h']=im.size
 cats=[dict(slug=c[0],name=c[1],desc=c[2],color=c[3]) for c in CATS]
-cats[[c['slug'] for c in cats].index('cards')].update(name='Cards & gift tags',desc='Vibrant cards for Christmas, birthdays, Diwali, Eid, Holi, Rakhi, anniversaries and more. Personalise them online or print and write.')
+cats[[c['slug'] for c in cats].index('cards')].update(name='Cards & gift tags',desc='Vibrant cards for birthdays, Christmas, Diwali, Eid, Holi, Rakhi, weddings and more. Personalise them online or print and write.')
 feat=['christmas-tree-card','morning-routine-chart','2027-wall-calendar','birthday-balloons-card','winter-new-year-activity-pack','monthly-budget-planner','new-year-2027-fireworks-card','daily-planner']
 json.dump(dict(products=prods,cats=cats,featured=feat),open('/root/pp/data/catalog.json','w'),indent=0)
 print(len(prods))
